@@ -1,18 +1,19 @@
-# Virtual environment
+# Virtual environments
 venv/
-
+.venv/
 # Python cache
 __pycache__/
 *.pyc
-
-# Environment variables
+.pytest_cache/
+# Secrets
 .env
-
-# IDE
+.env.*
+!.env.example
+# IDE and OS
 .vscode/
-
-# OS files
 .DS_Store
 Thumbs.db
-
+# Local generated data
 tests/sample_data/
+data/uploads/
+data/indexes/
